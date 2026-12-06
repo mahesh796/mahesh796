@@ -15,7 +15,6 @@ I’m a **Data Scientist with 5+ years of experience** building and deploying **
 
 I work at the intersection of **AI engineering + business impact**, designing systems that go from idea → production → measurable outcomes.
 
-* 🔍 Focus: **RAG, Multi-Agent Systems, Text-to-SQL**
 * ⚙️ Strong in **end-to-end deployment & MLOps**
 * 🤝 Experienced in **stakeholder-facing AI solutions**
 * 📈 Delivered systems impacting **fintech, healthcare, and analytics domains**
@@ -28,7 +27,6 @@ I work at the intersection of **AI engineering + business impact**, designing sy
 
 **Data Scientist | Jan 2025 – Present**
 
-* Built **LLM-powered Text-to-SQL & insight generation systems** using multi-agent architectures
 * Designed **document intelligence pipelines (PDF → structured data)**
 * Developed **LLM evaluation frameworks** (accuracy, latency, cost)
 * Deployed **real-time inference systems** using FastAPI microservices
